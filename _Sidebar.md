@@ -1,19 +1,24 @@
-# Issue selection
+# Step-by-step collaboration process
 
-[Issues open for collaboration](https://github.com/ni/open-source/wiki/issues-open-for-collaboration)
+1.  [Select a GitHub issue](https://github.com/ni/open-source/wiki/selecting-a-github-issue)
+2.  [Checkout the feature branch](https://github.com/ni/open-source/wiki/checkout-feature-branch) 
+3.  [Run the CI/CD layer locally](https://github.com/ni/open-source/wiki/run-ci-cd-layer-locally) 
+4.  [Work on the source code](https://github.com/ni/open-source/wiki/work-on-the-source) 
+5.  [Submit pull request](https://github.com/ni/open-source/wiki/pull-request-submission)
+6.  [Solve any review comments](https://github.com/ni/open-source/wiki/pull-request-review-process) 
 
-[Multiple developers collaborating on the same issue](https://github.com/ni/open-source/wiki/issues-open-for-collaboration)
+***
 
-# Collaboration process
+# Collaboration process additional information
 
-[Lifecycle of a community driven feature](https://github.com/ni/open-source/wiki/community-driven-feature-lifecycle) 
+* [Lifecycle of a community driven feature](https://github.com/ni/open-source/wiki/community-driven-feature-lifecycle) 
 
-## Example 1## 
+* [How we use labels](https://github.com/ni/open-source/wiki/how-we-use-labels) 
 
-# Issue selection
+* [Issues open for collaboration](https://github.com/ni/open-source/wiki/issues-open-for-collaboration)
 
-# Unit tests
+* [Multiple developers collaborating on the same issue](https://github.com/ni/open-source/wiki/multiple-developer-same-issue-scenario)
 
-[How to build remotely using GitHub actions](https://github.com/ni/open-source/wiki/github-actions)
+* [Single developer working on an issue](https://github.com/ni/open-source/wiki/multiple-developer-same-issue-scenario)
 
-[FAQ](https://github.com/ni/open-source/wiki/ci-cd-faq)
+***
