@@ -1,5 +1,9 @@
-# Step-by-step collaboration process
-These are the 6 steps to get a community-driven collaboration into the next shipping version of LabVIEW.
+# Introduction
+
+* [Collaborating with NI](https://github.com/ni/open-source/wiki/collaborating-with-ni)
+* [Requirements for NI to accept contributions](https://github.com/ni/open-source/wiki/requirements-for-accepting-contributions)
+
+# Step-by-step instructions on how to collaborate
 
 1.  [Select a GitHub issue](https://github.com/ni/open-source/wiki/selecting-a-github-issue)
 2.  [Checkout the feature branch](https://github.com/ni/open-source/wiki/checkout-feature-branch) 
@@ -8,8 +12,17 @@ These are the 6 steps to get a community-driven collaboration into the next ship
 5.  [Submit pull request](https://github.com/ni/open-source/wiki/pull-request-submission)
 6.  [Go through NI's pull request review process](https://github.com/ni/open-source/wiki/pull-request-review-process) 
 
-***
+# Pull request review process
+Everything you need to know on how to pass your review process when you are ready to submit your code to us
+
+* [Gatekeeper review process](https://github.com/ni/open-source/wiki/gatekeeper-review-process)
+* [Gate 1](https://github.com/ni/open-source/wiki/gate-1)
+* [Gate 2](https://github.com/ni/open-source/wiki/gate-2)
+* [Gate 3](https://github.com/ni/open-source/wiki/gate-3)
+* [Gate 4](https://github.com/ni/open-source/wiki/gate-4)
+
 # Collaboration process additional information
+Additional information that explains the issue selection process, steering committees, and governance model.
 
 * [Lifecycle of a community driven feature](https://github.com/ni/open-source/wiki/community-driven-feature-lifecycle) 
 * [How we use labels](https://github.com/ni/open-source/wiki/how-we-use-labels) 
