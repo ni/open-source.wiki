@@ -1,1 +1,1 @@
-q
+![alt text](docs\lifecycle-community-driven-feature.jpg) 
