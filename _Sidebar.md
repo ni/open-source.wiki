@@ -15,7 +15,7 @@
 # Pull request review process
 Everything you need to know on how to pass your review process when you are ready to submit your code to us
 
-* [[Gatekeeper review process]](https://github.com/ni/open-source/wiki/pull-request-review-process) 
+* [Gatekeeper review process](https://github.com/ni/open-source/wiki/pull-request-review-process) 
 
 # Collaboration process additional information
 Additional information that explains the issue selection process, steering committees, and governance model.
