@@ -15,11 +15,7 @@
 # Pull request review process
 Everything you need to know on how to pass your review process when you are ready to submit your code to us
 
-* [Gatekeeper review process](https://github.com/ni/open-source/wiki/gatekeeper-review-process)
-* [Gate 1](https://github.com/ni/open-source/wiki/gate-1)
-* [Gate 2](https://github.com/ni/open-source/wiki/gate-2)
-* [Gate 3](https://github.com/ni/open-source/wiki/gate-3)
-* [Gate 4](https://github.com/ni/open-source/wiki/gate-4)
+* [[Gatekeeper review process]](https://github.com/ni/open-source/wiki/pull-request-review-process) 
 
 # Collaboration process additional information
 Additional information that explains the issue selection process, steering committees, and governance model.
@@ -27,10 +23,5 @@ Additional information that explains the issue selection process, steering commi
 * [Lifecycle of a community driven feature](https://github.com/ni/open-source/wiki/community-driven-feature-lifecycle) 
 * [How we use labels](https://github.com/ni/open-source/wiki/how-we-use-labels) 
 * [Issues open for collaboration](https://github.com/ni/open-source/wiki/issues-open-for-collaboration)
-
-# Practical examples of collaboration
-
-* [Multiple developers collaborating on the same issue](https://github.com/ni/open-source/wiki/multiple-developer-same-issue-scenario)
-* [Single developer working on new issue](https://github.com/ni/open-source/wiki/single-developer-single-issue-scenario)
 
 ***
